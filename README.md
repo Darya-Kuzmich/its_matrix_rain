@@ -44,3 +44,7 @@ g++ -std=c++23 -O2 -Wall -Wextra -pedantic \
 | `+`, `-` | Increase / Decrease speed |
 | `c` | Change color theme |
 | `q`, `Esc` | Exit |
+
+## Demo
+
+https://github.com/user-attachments/assets/80e94657-24b0-4727-ba18-cebbf8373835
